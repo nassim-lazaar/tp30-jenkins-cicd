@@ -8,7 +8,7 @@ pipeline {
     stages {
         stage('Git Clone') {
             steps {
-                git branch: 'main', url: 'https://github.com/lachgar/jenkins.git'
+                git branch: 'main', url: 'https://github.com/nassim-lazaar/tp30-jenkins-cicd.git'
             }
         }
 
