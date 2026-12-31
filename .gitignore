@@ -1,0 +1,34 @@
+# Maven / Java build outputs
+target/
+POV-JAVA/target/
+*.jar
+*.war
+*.ear
+*.class
+*.log
+
+# IDE / Editor files
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.classpath
+.project
+.settings/
+.sts4-cache
+.apt_generated
+.factorypath
+.springBeans
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets / local tooling (never commit)
+.env
+.env.*
+ngrok.yml
+*.pem
+*.key
